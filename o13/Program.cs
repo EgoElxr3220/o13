@@ -5,7 +5,7 @@ internal class Program
     {
         TreasureChest chest = new TreasureChest();
         chest.AddGold(77);
-        chest.RemoveGold(23);
+        chest.RemoveGold(78);
         chest.DisplayGold();
     }
 }

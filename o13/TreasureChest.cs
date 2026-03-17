@@ -16,9 +16,16 @@ namespace o13
 
         public void RemoveGold(int gold)
         {
-            Console.WriteLine($"{gold} gold removed!");
-            Gold -= gold;
-            if (Gold < 0) Gold = 0;
+            if (Gold >= gold)
+            {
+                Console.WriteLine($"{gold} gold removed!");
+                Gold -= gold;
+            }
+            else if (Gold < gold)
+            {
+                Console.WriteLine("Cannot remove more gold than the chest contains!");
+                Gold = 0;
+            }
         }
 
         public void DisplayGold()
